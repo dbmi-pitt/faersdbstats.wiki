@@ -1,12 +1,14 @@
 The current purpose of this wiki is to provide some direction for 2 primary use cases:
 1. Adding new quarters of data to our faers database or 
-2. reload all the quarters of data.
+2. Reload all the quarters of data
 
 Some guidelines:
 
 - All database connections done at the Pentaho level
 
-- Downloaded data will go into your local machine's data folder **1 level above** the root level of your repository and then uploaded into the s3 location configured in your .config file.
+- Locally /path/to/downloaded/faersdbstats_repo/ would imply ${BASE_FILE_DIR} will be configured to /path/to/downloaded/
+
+- Downloaded data will go into your local machine's data folder **1 level above** the root level of your repository and then uploaded into the s3 location configured in your .config file. (${BASE_FILE_DIR}/data_from_s3/)
 
 - Data will be stored within statically named folders within the data folder (ie Demographic data within data/demo)
    for example:
@@ -30,15 +32,12 @@ it will loop these domains demo, drug, indi, outc, reac, rpsr, and ther.
   for example
         /local/path/to/data_from_s3/faers/demo/demo.txt
 
-- If needed, logic around a single quarter or all data will be defined as a Boolean in the .config or simply an empty vs sql string variable 
-(ie use case new quarter data, therefore we don’t want to truncate tables)
-(ie 
-    union all 
-    select * from demo_legacy…
-)
-(ie drop table string environment variable  ? ) 
-
-- Data will be cat'd into one file, then loaded into a staging table, before being added to main table. (ie loaddata/demo_data_to_upload.txt, to demo_staging table, to demo table)  note: the demo_data_to_upload.txt will not be uploaded to s3, data/demo/{year}/{quarter}/data.txt will be?
+- Data will be staged in one file, then loaded to the domain table in stage_3. 
+  - if LOAD_ALL_TIME=1 then
+    - data_from_s3/faers/demo/demo.txt to demo table 
+  - else LOAD_NEW_YEAR && LOAD_NEW_QUARTER
+    - data_from_s3/{year}/{quarter}/DEMO12Q4.txt > data_from_s3/faers/demo/demo.txt > demo table
+note: the demo_data_to_upload.txt will not be uploaded to s3, data/demo/{year}/{quarter}/data.txt will be?
 
 **Preferences noted over current version:**
 
