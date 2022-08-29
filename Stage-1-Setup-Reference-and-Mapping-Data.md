@@ -10,7 +10,7 @@ This stage brings in the configuration variables set by twice running the stage_
      - country_codes reloaded
    - else 
      - Refresh orange book data...
-       - script will download new quarter from https://fis.fda.gov/content/Exports/aers_ascii_"${LOAD_NEW_YEAR}${LOAD_NEW_QUARTER,,}
+       - script will download new quarter from ```https://fis.fda.gov/content/Exports/aers_ascii_"${LOAD_NEW_YEAR}${LOAD_NEW_QUARTER,,}```
        - script will upload to s3://your-bucket-location/data/faers/$domain/YY/QTR
 
 1. Country Codes Job
