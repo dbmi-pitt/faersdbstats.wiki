@@ -13,5 +13,26 @@
 ***
 
 #### Database connections
-##### within pentaho you should see your database connections on the left and after running stage_0 w/ a good config file you should be able to double click and test them successfully
+##### Within Pentaho (for stages_1 and higher) you should see your database connections on the left
 ![image](https://user-images.githubusercontent.com/23246691/187289515-8f383c5e-a97d-4678-ba8a-95ec38c9e2f6.png)
+* After running stage_0 w/ a good config file you should be able to double click the db connections and click "test" to test the connection
+
+***
+
+To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
+
+***
+
+Disabling a hop in a transform effectively disables the connected steps
+
+***
+
+#### Transform steps run in parallel however an example of a flow control blocking step (a "wait") is implemented in stage_4_faers_outc_log_qtrs.kjb
+
+***
+
+Some helpful getting started w/ Pentaho tutorials:
+https://www.youtube.com/watch?v=pKn2oWGM3RA&list=PLugvKv0YE9AzPehm2oArspyCRRwQMiN1o
+
+
+
