@@ -4,8 +4,14 @@
 ***
 
 #### You can right click through the meta.kjb to easily open other stages
-![image](https://user-images.githubusercontent.com/23246691/187288300-1f2c2de3-c451-40dc-a244-37b0243ea6ec.png)
+![image](https://user-images.githubusercontent.com/23246691/187289816-9e547228-1808-48db-a9d0-677fe1227b7a.png)
 
 ***
 
-#### When running stage_0_set_pentaho_vars.kjb expect errors on first run, simply run again
+#### When setting vars by running stage_0_set_pentaho_vars.kjb expect errors on first run, simply run again
+
+***
+
+#### Database connections
+##### within pentaho you should see your database connections on the left and after running stage_0 w/ a good config file you should be able to double click and test them successfully
+![image](https://user-images.githubusercontent.com/23246691/187289515-8f383c5e-a97d-4678-ba8a-95ec38c9e2f6.png)
