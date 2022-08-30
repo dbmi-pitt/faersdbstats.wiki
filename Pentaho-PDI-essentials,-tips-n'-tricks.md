@@ -24,7 +24,7 @@
 To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
 
 ***
-
+# Transformations
 Disabling a hop in a transform effectively disables the connected steps
 
 ***
