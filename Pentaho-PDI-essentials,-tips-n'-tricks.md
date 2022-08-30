@@ -1,9 +1,4 @@
 # Job tips
-## Navigating
-#### You can right click through the meta.kjb to easily open other stages
-![image](https://user-images.githubusercontent.com/23246691/187289816-9e547228-1808-48db-a9d0-677fe1227b7a.png)
-
-***
 
 ## Ordering Steps
 #### An example of a logic if's in between steps is in the meta.kjb w/ the SUCCESS IF LOAD_ALL_TIME=1 (red hop/arrow taken if fails; green hop taken if true)
