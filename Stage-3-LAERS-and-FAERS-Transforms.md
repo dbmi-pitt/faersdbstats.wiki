@@ -8,7 +8,7 @@ All hops enabled:
 
 # Troubleshooting
  
-- To focus trouble-shoot one domain disable hops
+- To troubleshoot one domain disable hops
   - example only domain enabled:
     ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
 
