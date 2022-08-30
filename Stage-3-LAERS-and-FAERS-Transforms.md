@@ -14,9 +14,11 @@ All hops enabled:
   - sed replaced both the CR and the LF of CRLF none printing line break character to create alternating rows of data source should be fixed with `tr -d '\015' <${domain}.txt >${domain}.txt`
 ## Suggested steps to fix a domain.txt file
 - Isolate the problem by viewing the file
-  - head and tail domain.txt
+  - `head` and `tail` domain.txt
     - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
     - run `head demo.txt` `tail demo.txt`
+  - Open in vscode
+  - Attempt to open in LibreOffice Calc
 - To edit header (first line) of staged domain.txt
   - open .txt file in vscode (it can hang where libreoffice calc cannot due to size of file)
   - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
