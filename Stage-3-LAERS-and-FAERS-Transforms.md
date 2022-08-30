@@ -14,8 +14,8 @@ All hops enabled:
   - sed replaced both the CR and the LF of CRLF none printing line break character to create alternating rows of data source should be fixed with `tr -d '\015' <${domain}.txt >${domain}.txt`
 ## Suggested steps to fix a domain.txt file
 - Isolate the problem by viewing the file
-- View staged domain source file (ie demo.txt)
-  - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
+  - head and tail domain.txt
+    - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
     - run `head demo.txt` `tail demo.txt`
 - To edit header (first line) of staged domain.txt
   - open .txt file in vscode (it can hang where libreoffice calc cannot due to size of file)
