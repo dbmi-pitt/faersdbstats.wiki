@@ -10,7 +10,8 @@ All hops enabled:
 - The domain.txt is built by stage_2's s3_data_download.sh (ie demo.txt, drug.txt, etc)
 - Previous domain.txt issues encountered
   - Headers (1st lines of files in the s3 bucket do not match)
-  - Missing column(s) of data for first few quarters\
+  - Missing column(s) of data for first few quarters
+  - sed replaced both the CR and the LF of CRLF none printing line break character to create alternating rows of data source should be fixed with `tr -d '\015' <${domain}.txt >${domain}.txt`
 ## Suggested steps to fix a domain.txt file
 - Isolate the problem by viewing the file
 - View staged domain source file (ie demo.txt)
