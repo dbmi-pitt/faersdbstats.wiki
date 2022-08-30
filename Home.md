@@ -1,8 +1,8 @@
 # Getting Started
-### Preq's
-* Postgres
+### Dependencies
+* Postgres 9.1+ (create table if not exists)
 * Pentaho Spoon (built w/ 8.4 then 9.2)
-* Aws s3 bucket and credentials
+* AWS s3 bucket and credentials
 
 # 1. Clone in repo
   - ```git clone https://github.com/dbmi-pitt/faersdbstats.git```
