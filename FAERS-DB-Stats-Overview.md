@@ -2,7 +2,8 @@
 1. Adding new quarters of data to our faers (and laers) database
 2. Reloading all the quarters of data
 
-# [meta.kjb](../meta.kjb) is a conceptual overview job
+# [meta.kjb](../blob/pentaho_stages/meta.kjb) is a conceptual overview job
+  -To be opened and viewed in Pentaho
 
 ## Guidelines:
 
