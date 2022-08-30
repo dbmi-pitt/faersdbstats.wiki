@@ -37,4 +37,5 @@ ie: ${BASE_FILE_DIR} would be the '/path/to/your' of '/path/to/your/repo' (repo'
 ![image](https://user-images.githubusercontent.com/23246691/187289816-9e547228-1808-48db-a9d0-677fe1227b7a.png)
 
 # 4. Run stage_#'s in order
-  - Follow wiki pages for addition stage documentation
+  - Follow wiki pages for additional stage documentation
+  - [Stage 0 Wiki](../Stage-0---Getting-Started-and-Setting-Pentaho-Vars)
