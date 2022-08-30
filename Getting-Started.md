@@ -34,3 +34,4 @@ ie: ${BASE_FILE_DIR} would be the '/path/to/your' of '/path/to/your/repo' (repo'
 # 3. Open ../meta.kjb in pentaho
 
 # 4. Run stage_#'s in order
+  - Follow wiki pages for addition stage documentation
