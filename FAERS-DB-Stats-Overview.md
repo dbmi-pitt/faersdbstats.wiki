@@ -2,6 +2,8 @@
 1. Adding new quarters of data to our faers (and laers) database
 2. Reloading all the quarters of data
 
+# [meta.kjb](../meta.kjb) is a conceptual overview job
+
 ## Guidelines:
 
 - All database connections done at the Pentaho level
