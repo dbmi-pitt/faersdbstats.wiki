@@ -1,4 +1,5 @@
-# Preq's
+# Getting Started
+## Preq's
 * Postgres
 * Pentaho Spoon (built w/ 8.4 then 9.2)
 * Aws s3 bucket and credentials
