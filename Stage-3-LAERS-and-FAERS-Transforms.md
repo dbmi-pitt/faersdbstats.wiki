@@ -19,6 +19,7 @@ All hops enabled:
     - run `head demo.txt` `tail demo.txt`
   - Open in vscode
   - Attempt to open in LibreOffice Calc (often cannot due to size of file and will drop last rows)
+- To view s3 source files headers (1st lines) run ../troubleshooting_scripts/s3_data_download_header_finder.sh
 - To edit header (first line) of staged domain.txt
   - open .txt file in vscode 
   - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
