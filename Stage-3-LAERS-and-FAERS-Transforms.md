@@ -18,12 +18,12 @@ All hops enabled:
     - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
     - run `head demo.txt` `tail demo.txt`
   - Open in vscode
-  - Attempt to open in LibreOffice Calc
+  - Attempt to open in LibreOffice Calc (often cannot due to size of file and will drop last rows)
 - To edit header (first line) of staged domain.txt
-  - open .txt file in vscode (it can hang where libreoffice calc cannot due to size of file)
+  - open .txt file in vscode 
   - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
 - To create file you can open in libreoffice calc `sed '15001,$ d' domain.txt > domain_with_15001_lines.txt`
-- To troubleshoot one domain disable hops
+- Once fixed attempt a reload by disabling other domain hops
   - example only demo domain enabled:
     ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
 
