@@ -24,7 +24,7 @@
         /local/path/to/data_from_s3/faers/drug/2012/Q4
         ...
         /local/path/to/data_from_s3/faers/drug/2021/Q4
-## faers vs (legacy) 
+## faers vs laers (legacy) timeframes
 laers switches from 2012 Q3 (laers) to 2012 Q4 (faers); legacy being oldest to '12 Q3
 
 it will loop these domains demo, drug, indi, outc, reac, rpsr, and ther. 
