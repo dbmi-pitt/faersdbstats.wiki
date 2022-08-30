@@ -4,7 +4,7 @@
 * Aws s3 bucket and credentials
 
 # 1. Clone in repo
-- [ ] Clone in this repository to your local computer /path/to/your/repo/
+  - `git clone https://github.com/dbmi-pitt/faersdbstats.git`
 
 # 2. Setting up your config file
 
