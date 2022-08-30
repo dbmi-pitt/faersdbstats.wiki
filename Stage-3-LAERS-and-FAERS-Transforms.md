@@ -15,9 +15,9 @@ All hops enabled:
 - To view staged source file
   - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
     - run `head demo.txt` `tail demo.txt`
-- To edit headers
-  - open .txt file in vscode
+- To edit header (first line) of staged domain.txt
+  - open .txt file in vscode (it can hang where libreoffice calc cannot due to size of file)
   - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
-
+- To create file you can open in libreoffice `sed '15001,$ d' domain.txt > domain_with_15001_lines.txt`
 
 and see s3_data_download.sh variants to rebuild staged source file
