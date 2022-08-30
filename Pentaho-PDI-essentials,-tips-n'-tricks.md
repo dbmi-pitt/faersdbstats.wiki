@@ -10,6 +10,11 @@
 ![image](https://user-images.githubusercontent.com/23246691/187287820-f236c12e-f57a-43e7-8966-72db40b24da5.png)
 
 ***
+## Job creation
+To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
+
+
+***
 # faersdbstats
 #### When setting vars by running stage_0_set_pentaho_vars.kjb expect errors on first run, simply run again
 
@@ -19,9 +24,6 @@
 ![image](https://user-images.githubusercontent.com/23246691/187289515-8f383c5e-a97d-4678-ba8a-95ec38c9e2f6.png)
 * After running stage_0 w/ a good config file you should be able to double click the db connections and click "test" to test the connection
 
-***
-
-To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
 
 ***
 # Transformations
