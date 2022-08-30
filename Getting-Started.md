@@ -6,7 +6,7 @@
 # 1. Clone in repo
 - [ ] Clone in this repository to your local computer /path/to/your/repo/
 
-# 1. Setting up your config file
+# 2. Setting up your config file
 
 * Open stage_0_set_pentaho/example_config.config 
 * Add your values
@@ -25,6 +25,6 @@
 
 ie: ${BASE_FILE_DIR} would be the '/path/to/your' of '/path/to/your/repo' (repo's parent directory)
 
-# 1. Open ../meta.kjb in pentaho
+# 3. Open ../meta.kjb in pentaho
 
-# 1. Run stage_#'s in order
+# 4. Run stage_#'s in order
