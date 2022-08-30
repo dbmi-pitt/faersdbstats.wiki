@@ -7,17 +7,22 @@ All hops enabled:
 ![image](https://user-images.githubusercontent.com/23246691/187460211-33f9cdff-ac30-4e1a-8fda-799cde689921.png)
 
 # Troubleshooting
- 
-- To troubleshoot one domain disable hops
-  - example only demo domain enabled:
-    ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
-
-- To view staged source file
+- The domain.txt is built by stage_2's s3_data_download.sh (ie demo.txt, drug.txt, etc)
+- Previous domain.txt issues encountered
+  - Headers (1st lines of files in the s3 bucket do not match)
+  - Missing column(s) of data for first few quarters\
+## Suggested steps to fix a domain.txt file
+- Isolate the problem by viewing the file
+- View staged domain source file (ie demo.txt)
   - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
     - run `head demo.txt` `tail demo.txt`
 - To edit header (first line) of staged domain.txt
   - open .txt file in vscode (it can hang where libreoffice calc cannot due to size of file)
   - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
 - To create file you can open in libreoffice calc `sed '15001,$ d' domain.txt > domain_with_15001_lines.txt`
+- To troubleshoot one domain disable hops
+  - example only demo domain enabled:
+    ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
+
 
 and see s3_data_download.sh variants to rebuild staged source file
