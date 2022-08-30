@@ -9,8 +9,15 @@ All hops enabled:
 # Troubleshooting
  
 - To troubleshoot one domain disable hops
-  - example only domain enabled:
+  - example only demo domain enabled:
     ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
+
+- To view staged source file
+  - cd to `${BASE_FILE_DIR}/"domain"` (ie /repos/parent/dir/demo)
+    - run `head demo.txt` `tail demo.txt`
+- To edit headers
+  - open .txt file in vscode
+  - ...or `sed -i '0,/\$yr\$qtr/{s/\$yr\$qtr/\$qtr\$yr/}' indi.txt` [swap first occurrence](https://stackoverflow.com/questions/148451/how-to-use-sed-to-replace-only-the-first-occurrence-in-a-file)
 
 
 and see s3_data_download.sh variants to rebuild staged source file
