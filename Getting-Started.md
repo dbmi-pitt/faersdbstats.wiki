@@ -20,6 +20,7 @@
    - Navigate to https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files 
    - Get CEM_ORANGE_BOOK_DOWNLOAD_URL value:
 ![image](https://user-images.githubusercontent.com/23246691/187484306-1d697569-1996-428d-adf7-f46cceffe979.png)
+   - Download the file and set CEM_ORANGE_BOOK_DOWNLOAD_FILENAME to name of file downloaded
 ![image](https://user-images.githubusercontent.com/23246691/187484433-cd31eadc-bf3c-4792-9482-798095d32f25.png)
 1. AWS - s3 bucket information ('$aws configure list' command should return same values)
 1. DATABASE - main postgres database config vars
