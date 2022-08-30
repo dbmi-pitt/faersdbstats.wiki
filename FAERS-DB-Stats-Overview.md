@@ -1,6 +1,6 @@
 # Use cases
-1. Adding new quarters of data to our faers database or 
-2. Reload all the quarters of data
+1. Adding new quarters of data to our faers (and laers) database
+2. Reloading all the quarters of data
 
 ## Guidelines:
 
