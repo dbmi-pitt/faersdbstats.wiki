@@ -47,5 +47,3 @@ note: the demo_data_to_upload.txt will not be uploaded to s3, data/demo/{year}/{
 - all load_* become a single transform (to allow for parallel processing)
 
 - load new data into “staging” temp data
-
-- then separate step that moves to demo legacy
