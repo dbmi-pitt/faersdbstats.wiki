@@ -11,7 +11,9 @@
 
 ***
 ## Job creation
-To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
+#### To quickly create a hop, left click on first step then center click first step and then center click on 2nd step.
+#### Share your database connection to make them available to new jobs and transforms
+![image](https://user-images.githubusercontent.com/23246691/187453233-cbd20f6d-f36e-4907-8f03-02606dc134fe.png)
 
 
 ***
