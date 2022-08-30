@@ -1,6 +1,6 @@
 # Important
 - Data is always loaded from the staged `${BASE_FILE_DIR}/"domain"/"domain".txt (ie /repos/parent/dir/demo/demo.txt for demographic data source)
-- Parallel processing on transforms means all domains load at ones
+- Parallel processing on transforms means all domains load at once
 - Domain tables are automatically truncated (an impulse start then stop will drop lots of data!!)
 
 # Troubleshooting
