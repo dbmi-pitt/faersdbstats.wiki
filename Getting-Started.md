@@ -16,7 +16,9 @@
 1. LOCAL DATA HANDLING - where your files will be locally
 1. TIMEFRAME - LOAD_ALL_TIME=1 and LOAD_NEW_QUARTER=Q1 and LOAD_NEW_YEAR=2022 are defined here, ie Q1 and YYYY.
 1. LOCAL LOG - Give your local log a name in this suggested format LOG-*MONTH*-*YEAR*-load.txt ie LOG-July-2022-load.txt
-1. ORANGE BOOK - Orange book data download link location #https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files #"Orange Book Data Files (compressed)" < path from link w/ text "Orange Book Data Files (compressed)"
+1. ORANGE BOOK - Orange book data download link location 
+   - Navigate to https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files 
+   - Get CEM_ORANGE_BOOK_DOWNLOAD_URL value:
 ![image](https://user-images.githubusercontent.com/23246691/187484306-1d697569-1996-428d-adf7-f46cceffe979.png)
 ![image](https://user-images.githubusercontent.com/23246691/187484433-cd31eadc-bf3c-4792-9482-798095d32f25.png)
 1. AWS - s3 bucket information ('$aws configure list' command should return same values)
