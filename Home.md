@@ -23,7 +23,7 @@
 ![image](https://user-images.githubusercontent.com/23246691/187484306-1d697569-1996-428d-adf7-f46cceffe979.png)
    - Download the file and set CEM_ORANGE_BOOK_DOWNLOAD_FILENAME to name of file downloaded
 ![image](https://user-images.githubusercontent.com/23246691/187484433-cd31eadc-bf3c-4792-9482-798095d32f25.png)
-1. AWS - s3 bucket information ('$aws configure list' command should return same values)
+1. AWS - s3 bucket information (`$aws configure list` command should return same values)
 1. DATABASE - main postgres database config vars
 1. PENTAHO LOG DATABASE - name the table that will reside in your main database's public schema
 1. COMPARISON DATABASE - if you have an older database to compare against, define it here, otherwise repeat main db's configuration to prevent errors
