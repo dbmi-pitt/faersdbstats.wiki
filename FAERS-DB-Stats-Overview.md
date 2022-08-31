@@ -43,10 +43,3 @@ it will loop these domains demo, drug, indi, outc, reac, rpsr, and ther.
     - data_from_s3/{year}/{quarter}/DEMO12Q4.txt > data_from_s3/faers/demo/demo.txt > demo table
 note: the demo_data_to_upload.txt will not be uploaded to s3, data/demo/{year}/{quarter}/data.txt will be?
 
-## **Preferences noted over ltscomputingllc's version:**
-
-- we get rid of all create_*
-
-- all load_* become a single transform (to allow for parallel processing)
-
-- load new data into “staging” temp data
