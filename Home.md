@@ -1,8 +1,12 @@
 # Getting Started
-### Dependencies
+## Instructions to execute the standardize FAERS data and generate safety signals ETL process in Pentaho
+### System Prerequisites
 * Postgres 9.1+ (create table if not exists)
 * Pentaho Spoon (built w/ 8.4 then 9.2)
 * AWS s3 bucket and credentials
+
+### Reference Data Prerequisites
+    - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI[Athena website](www.ohdsi.org/web/athena/)
 
 # 1. Clone in repo
   - ```git clone https://github.com/dbmi-pitt/faersdbstats.git```
