@@ -14,7 +14,8 @@
 * Save as faers_config.config in repo's parent directory (BASE_FILE_DIR)
 
 ## Overview of sections:
-1. LOCAL DATA HANDLING - where your files will be locally
+1. LOCAL DATA HANDLING - where your files will be locally 
+   - REBUILD_ALL_TIME_DATA_LOCALLY=1 triggers local data (data_from_s3) deletion and redownload in (./s3_data_download.sh)
 1. TIMEFRAME - LOAD_ALL_TIME=1 and LOAD_NEW_QUARTER=Q1 and LOAD_NEW_YEAR=2022 are defined here, ie Q1 and YYYY.
 1. LOCAL LOG - Give your local log a name in this suggested format LOG-*MONTH*-*YEAR*-load.txt ie LOG-July-2022-load.txt
 1. ORANGE BOOK - Orange book data download link location 
