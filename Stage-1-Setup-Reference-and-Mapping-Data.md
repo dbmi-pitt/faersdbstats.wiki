@@ -30,6 +30,4 @@ This stage brings in the configuration variables set by twice running the stage_
 
 1. Creates drug usagi mapping table
 
-
-
-
+[Stage 2 Wiki](./Stage-2-Initial-Data)
