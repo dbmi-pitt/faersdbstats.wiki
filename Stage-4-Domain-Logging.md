@@ -5,19 +5,19 @@
 ## Counts the number of records in Legacy LAERS domain tables (ie demo) and also in your comparison database 
 
 example log of INDI domain's table having same number of rows as comparison's INDI table:
-> INDI_LEGACY
-> 7382451 <-  cem_pitt_2022
-> 7382451 <-  cem
-> INDI_LEGACY PERFECTO!!!
+`INDI_LEGACY`
+`7382451 <-  cem_pitt_2022`
+`7382451 <-  cem`
+`INDI_LEGACY PERFECTO!!!`
 
 ## Counts the number of records in FAERS domain tables (ie demo) and also in your comparison database
 
 example from log of a match of DRUG domain
 
-> DRUG
-> 52584088 <-  cem_pitt_2022
-> 52584088 <-  cem
-> DRUG PERFECTO!!!
+> DRUG<br>
+> 52584088 <-  cem_pitt_2022<br>
+> 52584088 <-  cem<br>
+> DRUG PERFECTO!!!<br>
 
 ## Compares quarters of domain data
 
