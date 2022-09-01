@@ -23,15 +23,15 @@ example from log of a match of DRUG domain
 
 Example results:
 
-> RPSR  - 14046 - 21 - 1 - identical
-> RPSR  - 13123 - 21 - 2 - identical
-> ^matches
-> RPS4  - 25933 - 12 - 4 - deleted
-> RPSR  - 25933 - 12 - 4 - new
-> RPSR  - 16855 - 21 - 3 - deleted
-> RPSR  - 4936 - 21 - 4 - deleted
-> RPSR  - 13091 - 22 - 1 - deleted
-> ^differences
+> RPSR  - 14046 - 21 - 1 - identical<br>
+> RPSR  - 13123 - 21 - 2 - identical<br>
+> ^matches<br>
+> RPS4  - 25933 - 12 - 4 - deleted<br>
+> RPSR  - 25933 - 12 - 4 - new<br>
+> RPSR  - 16855 - 21 - 3 - deleted<br>
+> RPSR  - 4936 - 21 - 4 - deleted<br>
+> RPSR  - 13091 - 22 - 1 - deleted<br>
+> ^differences<br>
 
 
 
