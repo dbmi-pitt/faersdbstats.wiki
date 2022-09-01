@@ -17,6 +17,7 @@ note: in jobs (.kjb) arrows/hops transfer data and effectively "order steps" whi
 
 - Data will be stored within statically named folders within the data folder (ie Demographic data within data/demo)
    for example:
+```
         ...
         /local/path/to/data_from_s3/laers/demo/2012/Q2
         /local/path/to/data_from_s3/laers/demo/2012/Q3
@@ -29,12 +30,13 @@ note: in jobs (.kjb) arrows/hops transfer data and effectively "order steps" whi
         /local/path/to/data_from_s3/faers/drug/2012/Q4
         ...
         /local/path/to/data_from_s3/faers/drug/2021/Q4
-
+```
 - In summary
+```
        /local/path/to/  (should equal your BASE_FILE_DIR)
        /local/path/to/faersdbstats (should equal your FAERSDBSTATS_REPO_LOCATION)
        /local/path/to/data_from_s3 (where data going into your db goes; will be 1 quarter OR all data)
-
+```
 
 ## faers vs laers (legacy) timeframes
 laers switches from 2012 Q3 (laers) to 2012 Q4 (faers); legacy being oldest to '12 Q3
