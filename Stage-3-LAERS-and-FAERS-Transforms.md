@@ -31,4 +31,4 @@ All hops enabled:
     ![image](https://user-images.githubusercontent.com/23246691/187460350-25109473-70fd-4001-8792-608b44abf8a4.png)
 
 
-and see s3_data_download.sh variants to rebuild staged source file
+and see [s3_data_download.sh](../blob/master/stage_2_initial_data/s3_data_download.sh) variants to rebuild staged source file
