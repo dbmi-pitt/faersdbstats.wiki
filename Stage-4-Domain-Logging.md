@@ -1,13 +1,16 @@
 #FAERS - Domain Level
 
-In general, this will count the number of records in a domain table (ie demo) and also in your comparison database 
+# Simply run stage_4_meta.kjb
 
-The logging output is appended to the log file in first steps of stage_5_sqls.kjb
+## Counts the number of records in Legacy LAERS domain tables (ie demo) and also in your comparison database 
 
-If you do not want the derives to run, which can take a long time, disable this hop:
+example log of INDI domain's table having same number of rows as comparison's INDI table:
+> INDI_LEGACY
+> 7382451 <-  cem_pitt_2022
+> 7382451 <-  cem
+> INDI_LEGACY PERFECTO!!!
 
-![image](https://user-images.githubusercontent.com/23246691/187971454-49613eee-b7c1-4352-bf48-669d740ebcb6.png)
-
+## Counts the number of records in FAERS domain tables (ie demo) and also in your comparison database
 
 example from log of a match of DRUG domain
 
@@ -15,6 +18,24 @@ example from log of a match of DRUG domain
 > 52584088 <-  cem_pitt_2022
 > 52584088 <-  cem
 > DRUG PERFECTO!!!
+
+## Compares quarters of domain data
+
+Example results:
+
+> RPSR  - 14046 - 21 - 1 - identical
+> RPSR  - 13123 - 21 - 2 - identical
+> ^matches
+> RPS4  - 25933 - 12 - 4 - deleted
+> RPSR  - 25933 - 12 - 4 - new
+> RPSR  - 16855 - 21 - 3 - deleted
+> RPSR  - 4936 - 21 - 4 - deleted
+> RPSR  - 13091 - 22 - 1 - deleted
+> ^differences
+
+
+
+
 
 #LAERS - Domain Level 
 
