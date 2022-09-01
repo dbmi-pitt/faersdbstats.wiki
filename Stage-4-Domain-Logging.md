@@ -6,17 +6,25 @@
 
 example log of INDI domain's table having same number of rows as comparison's INDI table:
 >INDI_LEGACY<br>
->7382451 <-  cem_pitt_2022<br>
->7382451 <-  cem<br>
+>7382451 <-  DATABASE_NAME<br>
+>7382451 <-  DATABASE_COMPARISON_NAME<br>
 >INDI_LEGACY PERFECTO!!!<br>
+
+example of your database having extra rows of data in the domain table when compared to the database
+> DEMO<br>
+> 13440024 <-  DATABASE_NAME<br>
+> 12061699 <-  DATABASE_COMPARISON_NAME<br>
+> 1378325  EXTRA<br>
+
+...if records missing it will indicate "n MISSING"
 
 ## 2. Counts the number of records in FAERS domain tables (ie demo) and also in your comparison database
 
 example from log of a match of DRUG domain
 
 > DRUG<br>
-> 52584088 <-  cem_pitt_2022<br>
-> 52584088 <-  cem<br>
+> 52584088 <-  DATABASE_NAME<br>
+> 52584088 <-  DATABASE_COMPARISON_NAME<br>
 > DRUG PERFECTO!!!<br>
 
 ## 3. Compares quarters of domain data
