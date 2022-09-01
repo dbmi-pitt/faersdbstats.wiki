@@ -3,7 +3,7 @@
 2. Reloading all the quarters of data
 
 # [meta.kjb](../blob/pentaho_stages/meta.kjb) is a conceptual overview job
-  -To be opened and viewed in Pentaho
+  -meta.kjb is to be opened and viewed in Pentaho
 ![image](https://user-images.githubusercontent.com/23246691/187960016-6d962140-9779-452d-98eb-c1db04481a4a.png)
 
 
