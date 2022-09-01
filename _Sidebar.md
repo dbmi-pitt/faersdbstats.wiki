@@ -9,5 +9,5 @@
 ## [Stage 4 Domain Logging Wiki](./Stage-4-Domain-Logging)
 ## [Stage 5 SQLs Wiki](./Stage-3-LAERS-and-FAERS-Transforms)
 ## [Stage 6 SQLs Counts Wiki](./Stage-3-LAERS-and-FAERS-Transforms)
-## [Stage 7 db maintenance Wiki](./Stage-3-LAERS-and-FAERS-Transforms)
+## [Stage 7 DB Maintenance Wiki](./Stage-3-LAERS-and-FAERS-Transforms)
 ## [Pentaho Tips](./Pentaho-PDI-essentials,-tips-n'-tricks)
