@@ -43,6 +43,6 @@ ie: ${BASE_FILE_DIR} would be the '/path/to/your' of '/path/to/your/repo' (repo'
 
 # 4. Run stage_#'s in order
   - Follow wiki pages for additional stage documentation
-  - [Stage 0 Wiki](Stage-0-Setting-Pentaho-Vars.md)
-  - [Stage 0 Wiki](./Stage-0-Setting-Pentaho-Vars.md)
-  - [Stage 0 Wiki](../Stage-0-Setting-Pentaho-Vars.md)
+  - [Stage 0 Wiki](Stage-0-Setting-Pentaho-Vars)
+  - [Stage 0 Wiki](./Stage-0-Setting-Pentaho-Vars)
+  - [Stage 0 Wiki](../Stage-0-Setting-Pentaho-Vars)
