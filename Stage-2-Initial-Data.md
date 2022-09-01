@@ -5,4 +5,4 @@
    - see domain import file tweaks and s3_data_download variants
 1. Creates Legacy Database Structures (ie demo_legacy for data 
 
-[Stage 3 Wiki)[./Stage-3-LAERS-and-FAERS-Transforms]
+[Stage 3 Wiki](./Stage-3-LAERS-and-FAERS-Transforms)
