@@ -1,8 +1,8 @@
 #FAERS - Domain Level
 
-# Simply run stage_4_meta.kjb
+# Simply run stage_4_meta.kjb and it will...
 
-## Counts the number of records in Legacy LAERS domain tables (ie demo) and also in your comparison database 
+## 1. Counts the number of records in Legacy LAERS domain tables (ie demo) and also in your comparison database 
 
 example log of INDI domain's table having same number of rows as comparison's INDI table:
 `INDI_LEGACY`
@@ -10,7 +10,7 @@ example log of INDI domain's table having same number of rows as comparison's IN
 `7382451 <-  cem`
 `INDI_LEGACY PERFECTO!!!`
 
-## Counts the number of records in FAERS domain tables (ie demo) and also in your comparison database
+## 2. Counts the number of records in FAERS domain tables (ie demo) and also in your comparison database
 
 example from log of a match of DRUG domain
 
@@ -19,7 +19,7 @@ example from log of a match of DRUG domain
 > 52584088 <-  cem<br>
 > DRUG PERFECTO!!!<br>
 
-## Compares quarters of domain data
+## 3. Compares quarters of domain data
 
 Example results:
 
