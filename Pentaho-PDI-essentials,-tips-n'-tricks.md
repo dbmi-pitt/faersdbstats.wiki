@@ -12,7 +12,7 @@
 
 
 ***
-# faersdbstats
+# faersdbstats - stage 0
 #### When setting vars by running stage_0_set_pentaho_vars.kjb expect errors on first run, simply run again
 
 ***
