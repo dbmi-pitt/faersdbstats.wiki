@@ -1,6 +1,6 @@
 ***
 # faersdbstats - stage 0 - setting variables in Pentaho JVM
-- When setting vars by running stage_0_set_pentaho_vars.kjb expect errors on first run, simply run again
+- When setting vars by running stage_0_set_pentaho_vars.kjb if you get errors on first run, simply run again
 - If you've closed spoon between jobs you will need to reset variables by re-running stage_0's job.
 ***
 # Database connections
@@ -44,10 +44,10 @@ https://www.youtube.com/watch?v=pKn2oWGM3RA&list=PLugvKv0YE9AzPehm2oArspyCRRwQMi
 - For troubleshooting domain data files, see Stage_3's troubleshooting section
 
 **Q: Pentaho doesn't seem to have done anything, where do I look?**
-- A: - Check Logs
-       - Execution Results > Logging Results tab
-       - The terminal you launched ./spoon.sh in
-       - BASE_FILE_DIR/logs/LOG_FILENAME  (ie /parent_dir_of_your_repo/logs/)
+- A: Check...
+     - Execution Results > Logging Results tab
+     - The terminal you launched ./spoon.sh in
+     - BASE_FILE_DIR/logs/LOG_FILENAME  (ie /parent_dir_of_your_repo/logs/)
      - ...if logging results blank
        - Check your wifi download and upload speeds
        - Resize windows
@@ -57,3 +57,11 @@ https://www.youtube.com/watch?v=pKn2oWGM3RA&list=PLugvKv0YE9AzPehm2oArspyCRRwQMi
 
 ![image](https://user-images.githubusercontent.com/23246691/188001068-756dae7f-4487-45cd-b590-9c0e4649d8dd.png)
 - A: You're attempting to use a font not available on the system, change Pentaho's look and feel to the fonts (Tools > Options > "Look & Feel" tab
+
+**Q: I had to restart pentaho/spoon, and now my Stage 1-7 job has a lots of red error output:
+
+![image](https://user-images.githubusercontent.com/23246691/188008142-0ff0dbf5-eebd-4718-806f-1b45c9ff8409.png)
+
+-A: Re-run Stage_0 to set variables for Pentaho/Spoon they're stored in the JVM
+
+Note to check variables values at any point find a dialog input box anywhere (like right click step
