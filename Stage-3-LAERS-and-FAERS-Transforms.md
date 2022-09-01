@@ -21,7 +21,7 @@ All hops enabled:
     - run `head demo.txt` `tail demo.txt`
   - Open in vscode
   - Attempt to open in LibreOffice Calc (often cannot due to size of file and will drop last rows)
-- To view s3 source files headers (1st lines) run [../troubleshooting_scripts/s3_data_download_header_finder.sh](../troubleshooting_scripts/s3_data_download_header_finder.sh)
+- To view s3 source files headers (1st lines) run [troubleshooting_scripts/s3_data_download_header_finder.sh](../blob/master/troubleshooting_scripts/s3_data_download_header_finder.sh)
 [./troubleshooting_scripts/s3_data_download_header_finder.sh](./troubleshooting_scripts/s3_data_download_header_finder.sh)
 [troubleshooting_scripts/s3_data_download_header_finder.sh](troubleshooting_scripts/s3_data_download_header_finder.sh)
 - To edit header (first line) of staged domain.txt
