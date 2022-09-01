@@ -3,7 +3,7 @@
 ### System Prerequisites
 * Postgres 9.1+ (create table if not exists)
 * [Pentaho Spoon](https://sourceforge.net/projects/pentaho/files/latest/download) (built w/ 8.4 then 9.2)
-* AWS s3 bucket and credentials
+* [AWS S3 bucket](https://aws.amazon.com/s3/) and credentials
 
 ## Reference Data Prerequisites
    - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI
