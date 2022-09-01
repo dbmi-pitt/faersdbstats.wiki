@@ -6,7 +6,8 @@
 * AWS s3 bucket and credentials
 
 ### Reference Data Prerequisites
-    - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI[Athena website](www.ohdsi.org/web/athena/)
+    - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI
+    - [Athena website](http://www.ohdsi.org/web/athena/)
 
 # 1. Clone in repo
   - ```git clone https://github.com/dbmi-pitt/faersdbstats.git```
