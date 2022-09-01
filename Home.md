@@ -14,7 +14,7 @@
 
 # 2. Setting up your config file
 
-* Open [stage_0_set_pentaho_vars/example_config.config ](../blob/master/stage_0_set_pentaho/example_config.config )
+* Open [stage_0_set_pentaho_vars/example_config.config ](../blob/master/stage_0_set_pentaho_vars/example_config.config )
 * Add your values
 * Save as faers_config.config in repo's parent directory (BASE_FILE_DIR)
 
