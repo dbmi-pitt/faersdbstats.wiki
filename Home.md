@@ -5,7 +5,7 @@
 * Pentaho Spoon (built w/ 8.4 then 9.2)
 * AWS s3 bucket and credentials
 
-### Reference Data Prerequisites
+## Reference Data Prerequisites
     - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI
     - [Athena website](http://www.ohdsi.org/web/athena/)
 
