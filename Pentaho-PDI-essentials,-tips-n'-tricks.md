@@ -40,5 +40,20 @@ Disabling a hop in a transform effectively disables the connected steps
 Some helpful getting started w/ Pentaho tutorials:
 https://www.youtube.com/watch?v=pKn2oWGM3RA&list=PLugvKv0YE9AzPehm2oArspyCRRwQMiN1o
 
+# Troubleshooting
+- For troubleshooting domain data files, see Stage_3's troubleshooting section
 
+**Q: Pentaho doesn't seem to have done anything, where do I look?**
+- A: - Check Logs
+       - Execution Results > Logging Results tab
+       - The terminal you launched ./spoon.sh in
+       - BASE_FILE_DIR/logs/LOG_FILENAME  (ie /parent_dir_of_your_repo/logs/)
+     - ...if logging results blank
+       - Check your wifi download and upload speeds
+       - Resize windows
+       - Click around in pentaho to see if Logging results appear
 
+**Q: Why's Pentaho showing weird characters like this:**
+
+![image](https://user-images.githubusercontent.com/23246691/188001068-756dae7f-4487-45cd-b590-9c0e4649d8dd.png)
+- A: You're attempting to use a font not available on the system, change Pentaho's look and feel to the fonts (Tools > Options > "Look & Feel" tab
