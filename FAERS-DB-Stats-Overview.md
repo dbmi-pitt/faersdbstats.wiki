@@ -11,9 +11,15 @@ note: in jobs (.kjb) arrows/hops transfer data and effectively "order steps" whi
 
 - All database connections done at the Pentaho level
 
-- Locally /path/to/downloaded/faersdbstats_repo/ would imply ${BASE_FILE_DIR} will be configured to /path/to/downloaded/
+- Local file layout ought to be:
+```
+       /local/path/to/faersdbstats (where you cloned this; should equal your FAERSDBSTATS_REPO_LOCATION)
+       /local/path/to/  (1 level above repo; should equal your BASE_FILE_DIR)
+       /local/path/to/data_from_s3 (where data going into your db goes; will be 1 quarter OR all data)
 
-- Downloaded data will go into your local machine's data folder **1 level above** the root level of your repository and then uploaded into the s3 location configured in your .config file. (${BASE_FILE_DIR}/data_from_s3/)
+       $BASE_FILE_DIR must equal /local/path/to
+       $FAERSDBSTATS_REPO_LOCATION must equal /local/path/to/faersdbstats
+```
 
 - Data will be stored within statically named folders within the data folder (ie Demographic data within data/demo)
    for example:
@@ -31,15 +37,9 @@ note: in jobs (.kjb) arrows/hops transfer data and effectively "order steps" whi
         ...
         /local/path/to/data_from_s3/faers/drug/2021/Q4
 ```
-- In summary
-```
-       /local/path/to/  (should equal your BASE_FILE_DIR)
-       /local/path/to/faersdbstats (should equal your FAERSDBSTATS_REPO_LOCATION)
-       /local/path/to/data_from_s3 (where data going into your db goes; will be 1 quarter OR all data)
-```
 
-## faers vs laers (legacy) timeframes
-laers switches from 2012 Q3 (laers) to 2012 Q4 (faers); legacy being oldest to '12 Q3
+## FAERS vs LAERS (legacy) timeframes
+LAERS switches from 2012 Q3 (LAERS) to 2012 Q4 (FAERS); legacy being oldest to '12 Q3
 
 it will loop these domains demo, drug, indi, outc, reac, rpsr, and ther. 
 
