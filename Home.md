@@ -2,7 +2,7 @@
 ## Instructions to execute the standardize FAERS data and generate safety signals ETL process in Pentaho
 ### System Prerequisites
 * Postgres 9.1+ (create table if not exists)
-* Pentaho Spoon (built w/ 8.4 then 9.2)
+* [Pentaho Spoon](https://sourceforge.net/projects/pentaho/files/latest/download) (built w/ 8.4 then 9.2)
 * AWS s3 bucket and credentials
 
 ## Reference Data Prerequisites
