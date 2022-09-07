@@ -1,1 +1,0 @@
-[Pentaho-PDI-essentials,-tips-n'-tricks](./Pentaho-PDI-essentials,-tips-n'-tricks)
