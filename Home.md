@@ -5,9 +5,32 @@
 * [Pentaho Spoon](https://sourceforge.net/projects/pentaho/files/latest/download) (built w/ 8.4 then 9.2)
 * [AWS S3 bucket](https://aws.amazon.com/s3/) and credentials
 
-## Reference Data Prerequisites
+### Reference Data Prerequisites
    - a license for the latest available OHDSI CDMV5 Vocabulary tables from the OHDSI
    - [Athena website](http://www.ohdsi.org/web/athena/)
+
+# Your machine's file layout:
+![image](https://user-images.githubusercontent.com/23246691/188897583-93e824e2-74aa-4bda-8a46-2ec6e546263f.png)
+# AWS S3 FAERS ('12 Q4 and newer) file layout
+![image](https://user-images.githubusercontent.com/23246691/188898593-f7b47821-833c-4395-913f-c16683ff38f0.png)
+# AWS S3 LAERS ('12 Q3 and older) file layout
+![image](https://user-images.githubusercontent.com/23246691/188899695-9e06b432-816a-473a-827d-7747e8c3dff9.png)
+
+# Use cases:
+## All time 
+   - config var 
+     - LOAD_ALL_TIME=1
+   - puts all data faers and laers onto your s3 bucket
+   - downloads all s3 data to your machine
+   - loads into your local postgres database
+## Add one new quarter of data to local database 
+   - config vars 
+     - LOAD_NEW_YR=22 
+     - LOAD_NEW_QTR=Q4
+     - LOAD_ALL_TIME=0
+   - puts new quarter of data onto s3
+   - downloads new quarter of data locally
+   - loads new quarter of data into your postgres database
 
 # 1. Clone in repo
     git clone https://github.com/dbmi-pitt/faersdbstats.git
@@ -17,26 +40,6 @@
 * Open [stage_0_set_pentaho_vars/example_config.config ](../blob/master/stage_0_set_pentaho_vars/example_config.config )
 * Add your values
 * Save as faers_config.config in repo's parent directory (your BASE_FILE_DIR config variable's value)
-
-## Overview of sections:
-1. LOCAL DATA HANDLING - where your files will be locally 
-   - REBUILD_ALL_TIME_DATA_LOCALLY=1 triggers local data (data_from_s3) deletion and redownload in (./s3_data_download.sh)
-1. TIMEFRAME - LOAD_ALL_TIME=1 and LOAD_NEW_QUARTER=Q1 and LOAD_NEW_YEAR=2022 are defined here, ie Q1 and YYYY.
-1. LOCAL LOG - Give your local log a name in this suggested format LOG-*MONTH*-*YEAR*-load.txt ie LOG-July-2022-load.txt
-1. ORANGE BOOK - Orange book data download link location 
-   - Navigate to https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files 
-   - Get CEM_ORANGE_BOOK_DOWNLOAD_URL value:
-![image](https://user-images.githubusercontent.com/23246691/187484306-1d697569-1996-428d-adf7-f46cceffe979.png)
-   - Download the file and set CEM_ORANGE_BOOK_DOWNLOAD_FILENAME to name of file downloaded
-![image](https://user-images.githubusercontent.com/23246691/187484433-cd31eadc-bf3c-4792-9482-798095d32f25.png)
-1. AWS - s3 bucket information (`$aws configure list` command should return same values)
-1. DATABASE - main postgres database config vars
-1. PENTAHO LOG DATABASE - name the table that will reside in your main database's public schema
-1. COMPARISON DATABASE - if you have an older database to compare against, define it here, otherwise repeat main db's configuration to prevent errors
-
-
-
-ie: ${BASE_FILE_DIR} would be the '/path/to/your' of '/path/to/your/repo' (repo's parent directory)
 
 # 3. Open [./meta.kjb](../blob/master/meta.kjb) in pentaho
 #### You can right click through the meta.kjb to easily open other stages
