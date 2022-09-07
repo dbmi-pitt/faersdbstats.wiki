@@ -10,7 +10,16 @@
    - [Athena website](http://www.ohdsi.org/web/athena/)
 
 # Your machine's file layout:
-![image](https://user-images.githubusercontent.com/23246691/188897583-93e824e2-74aa-4bda-8a46-2ec6e546263f.png)
+![image](https://user-images.githubusercontent.com/23246691/188929073-39e865b6-8bbf-44bb-ba99-9e146a4df792.png)
+
+- data_from_s3 (is created by pentaho)
+
+- faersdbstats (is created by cloning in the repo)
+
+- logs (is created by pentaho in stage_1_setup.kjb)
+
+- my_config.conf (you create from the [example_conf.conf](./blob/master/stage_0_set_pentaho_vars/example_config.config)) 
+
 # AWS S3 FAERS ('12 Q4 and newer) file layout
 ![image](https://user-images.githubusercontent.com/23246691/188898593-f7b47821-833c-4395-913f-c16683ff38f0.png)
 # AWS S3 LAERS ('12 Q3 and older) file layout
