@@ -37,8 +37,8 @@
      - LOAD_NEW_YR=2022 
      - LOAD_NEW_QTR=Q4
      - LOAD_ALL_TIME=0
-   - puts new quarter of data onto s3
    - downloads new quarter of data locally
+   - puts new quarter of data onto s3
    - loads new quarter of data into your postgres database
 
 # 1. Clone in repo
