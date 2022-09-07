@@ -25,7 +25,7 @@
    - loads into your local postgres database
 ## Add one new quarter of data to local database 
    - config vars 
-     - LOAD_NEW_YR=22 
+     - LOAD_NEW_YR=2022 
      - LOAD_NEW_QTR=Q4
      - LOAD_ALL_TIME=0
    - puts new quarter of data onto s3
