@@ -9,5 +9,8 @@
   - replace 21st $ w/ $$$
   - then replace $$REPORTER_COUNTRY w/ $REPORTER_COUNTRY (since header had trailing $; just not the data section)
 
+# 06 Q2 DEMO Import File issue
+  Record isr 5025765 missing many columns
+
 # FAERS (12Q4-current day)
 
