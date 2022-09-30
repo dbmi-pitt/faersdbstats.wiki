@@ -30,4 +30,6 @@ This stage brings in the configuration variables set by twice running the stage_
 
 1. Creates drug usagi mapping table
 
+[ Fresh FDA Data Wrangling ](https://github.com/dbmi-pitt/faersdbstats/blob/master/stage_1_setup/data_from_fda_scripts/readme.md)
+
 [Stage 2 Wiki](./Stage-2-Initial-Data)
