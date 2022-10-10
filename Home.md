@@ -27,8 +27,22 @@
 
 # Use cases:
 ## All time 
-   - config var 
+   - config var
      - LOAD_ALL_TIME=1
+       - Drops all tables
+     - REBUILD_ALL_TIME_DATA_LOCALLY (1=yes or 0=no)
+        - if **yes**... (clobber alert back up your local domain import files)
+            - Stage one
+                - runs fda data download scripts for laers and faers
+                - attempts to rebuild domain import files (stage_1_setup > fix_fda_data step *needs developement*)
+                - syncs/uploads to s3 bucket
+            - Stage two
+                - s3 data sync (should be quick no change)
+        - if **no**...
+            - Stage one
+                - skips downloads
+            - Stage two
+                - s3 data sync (should be quick no change; or downloads all data if not locally)
    - puts all data faers and laers onto your s3 bucket
    - downloads all s3 data to your machine
    - loads into your local postgres database
