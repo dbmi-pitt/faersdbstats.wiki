@@ -19,4 +19,4 @@
 
 ### a [paper](https://www.nature.com/articles/sdata201626) to help understand the derive_unique_all_case.sql
 
-[Stage 6 Wiki](./Stage-6-SQL-Results-Counts-Transform)
+[Stage 6 Wiki](./Stage-6-SQL-Log-Derived-Results)
