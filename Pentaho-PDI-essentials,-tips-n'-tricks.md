@@ -34,6 +34,10 @@ Disabling a hop in a transform effectively disables the connected steps
 ***
 
 #### Transform steps run in parallel however an example of a flow control blocking step (a "wait") is implemented in stage_4_faers_outc_log_qtrs.kjb
+***
+
+Anything downstream of a data-grid input will have to run, even after a switch
+
 
 ***
 
