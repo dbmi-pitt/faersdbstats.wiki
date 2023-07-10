@@ -3,7 +3,7 @@
 ## [Getting Started](./)
 ## [Conceptual Overview](./wiki/FAERS-DB-Stats-Overview)
 ## [Stage 0 Set Vars Wiki](./wiki/Stage-0-Setting-Pentaho-Vars)
-## [Stage 1 Set-up Data Wiki](./wiki/Stage-1-Setup-Reference-and-Mapping-Data)
+## [Stage 1 Set-up Data Wiki](./blob/main/wiki/Stage-1-Setup-Reference-and-Mapping-Data)
 ## [Stage 2 Initial Data Wiki](./wiki/Stage-2-Initial-Data)
 ## [Stage 3 Domain Transforms Wiki](./wiki/Stage-3-LAERS-and-FAERS-Transforms)
 ## [Stage 4 Domain Logging Wiki](./wiki/Stage-4-Domain-Logging)
