@@ -18,7 +18,7 @@
 
 - logs (is created by pentaho in stage_1_setup.kjb)
 
-- my_config.conf (you create from the [example_conf.conf](./blob/master/stage_0_set_pentaho_vars/example_config.config)) 
+- my_config.conf (you create from the [example_conf.conf](https://github.com/dbmi-pitt/faersdbstats/blob/master/stage_0_set_pentaho_vars/example_config.config)) 
 
 # AWS S3 FAERS ('12 Q4 and newer) file layout
 ![image](https://user-images.githubusercontent.com/23246691/188898593-f7b47821-833c-4395-913f-c16683ff38f0.png)
