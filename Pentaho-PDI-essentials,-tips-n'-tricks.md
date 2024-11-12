@@ -6,6 +6,8 @@
 # Database connections
 ##### Within Pentaho (for stages_1 and higher) you should see your database connections on the left
 ![image](https://user-images.githubusercontent.com/23246691/187289515-8f383c5e-a97d-4678-ba8a-95ec38c9e2f6.png)
+(note these database connections are saved in /path/to/your/.kettle/shared.xml)
+
 * After running stage_0 w/ a good config file you should be able to double click the db connections and click "test" to test the connection
 * Check with Tools > Database > Explore
 
