@@ -71,3 +71,6 @@ https://www.youtube.com/watch?v=pKn2oWGM3RA&list=PLugvKv0YE9AzPehm2oArspyCRRwQMi
 -A: Re-run Stage_0 to set variables for Pentaho/Spoon they're stored in the JVM
 
 Note to check variables values at any point find a dialog input box anywhere (like right click step
+
+## resource
+https://pentaho-online.gitbook.io/how-to-pentaho-data-integration
