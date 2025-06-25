@@ -44,6 +44,8 @@
   
   - [ ] standard_case_outcome_drilldown (after the workflow for creating the table has been ran for the most recent FAERS data)
 
+  - [ ] standard_case_drug (after the workflow for creating the table has been ran for the most recent FAERS data)
+
   - [ ] lit_ref (preferably b/c of the need to make calls to pubmed when build,  but we need to consider the implication of cumulative calculations and possibly manage so that there is not time leakage)
 
 
