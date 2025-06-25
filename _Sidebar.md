@@ -12,3 +12,4 @@
 ## [Stage 7 DB Maintenance Wiki](../wiki/Stage-7-DB-Maintenance)
 ## [FAQ's](../wiki/FAQ's)
 ## [Pentaho Tips](../wiki/Pentaho-PDI-essentials,-tips-n'-tricks)
+## [Baseline data for parallel statistics calculation](../wiki/Baseline-data-for-parallel-statistics-calculation)
