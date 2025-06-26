@@ -18,7 +18,7 @@
 
   - [ ] drug and drug_legacy 
 
-- staging vocabulary - latest vocabulary with MeDDRA and RxNorm that corresponds date-wise with the FAERS data (currently true in cem_development_
+- staging vocabulary - latest vocabulary with MeDDRA and RxNorm that corresponds date-wise with the FAERS data (currently true in cem_development)
 
   - [ ] concept
 
