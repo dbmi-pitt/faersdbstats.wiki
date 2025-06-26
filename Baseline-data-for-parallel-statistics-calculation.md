@@ -18,11 +18,13 @@
 
   - [ ] drug and drug_legacy 
 
-- vocabulary - latest vocabulary with MeDDRA and RxNorm that corresponds date-wise with the FAERS data (currently true in cem_development_
+- staging vocabulary - latest vocabulary with MeDDRA and RxNorm that corresponds date-wise with the FAERS data (currently true in cem_development_
 
   - [ ] concept
 
     - [ ] integrating the NaPDI NP concepts and mappings to RxNorm NP products
+
+    - [ ] NOTE: multi-ingredient drug products are a known issue to be fixed later (meaning that all quarterly calculations are not correct for multi-ingredient drugs)
 
   - [ ] concept_relationship
 
