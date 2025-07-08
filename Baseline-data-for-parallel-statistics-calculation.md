@@ -20,7 +20,7 @@
 
 - staging vocabulary - latest vocabulary with MeDDRA and RxNorm that corresponds date-wise with the FAERS data (currently true in cem_development)
 
-  - [ ] concept
+  - [X] concept -- NOTE: has NP vocabulary that was validated in prior work. We will use this for now.
 
     - [ ] integrating the NaPDI NP concepts and mappings to RxNorm NP products
 
@@ -32,13 +32,13 @@
 
 - Deduplication (part II) specific 
 
-  - [ ] vigibase tables used for vigimatch - date corresponding with FAERS -- needs be checked (Current Vigibase is up through June 2025))
+  - [ ] vigibase tables used for vigimatch - date corresponding with FAERS -- needs be checked (Current Vigibase is up through June 2025 -- Brian to confirm that the schema is on vigibase_development))
 
-    - [ ] umc_der_safety_report
+    - [ ] umcdersafetyreportid 
 
-    - [ ] suspected_duplicate
+    - [ ] suspectedduplicate
 
-  - [ ] country_code
+  - [ ] country_code  -- NOTE: permission to skip and go with prior version 
 
   - [ ] combined_drug_mapping (after the workflow for creating the table has been ran for the most recent FAERS data)
 
